@@ -1,5 +1,15 @@
-## Hi there 👋
+## Niels Poelsma
 
+Mede-oprichter [Hellotest](https://www.hellotest.nl/). Bouw leerplatformen, WordPress-plugins en SEO-tooling.
+
+Werk vanuit Haarlem.
+
+### Werk
+- [Hellotest.nl](https://www.hellotest.nl/) — Online oefenplatform voor capaciteitentests
+- [Hellotest.de](https://www.hellotest.de/) — Duitse versie
+
+### Contact
+- [LinkedIn](https://www.linkedin.com/in/nielspoelsma/)
 <!--
 **nielspoelsma/nielspoelsma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
